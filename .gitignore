@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Training outputs
+results/*/
+results/*.png
+results/*.pkl
+time/
+tuning/
+dis_tuning/
+
+# Saved models
+*.pth
+
+# IDE
+.vscode/
+.idea/
+
+# Conda
+.env/
